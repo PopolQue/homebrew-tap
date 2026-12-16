@@ -1,6 +1,6 @@
 cask "mountwatch" do
-  version "0.3.0"
-  sha256 "a4b800225d320b60dee71917fc718a771c14c3571ee5e3588a0aa5d44a68c13a"
+  version "0.4.0"
+  sha256 "a885541f33a549fde069759a6664281686fa032e30b49d00ce5753fa4ee5fd57"
 
   url "https://github.com/PopolQue/MountWatch/releases/download/v#{version}/MountWatch-#{version}-universal.zip"
   name "MountWatch"
@@ -15,6 +15,7 @@ cask "mountwatch" do
   depends_on macos: :sequoia
 
   app "MountWatch.app"
+  binary "#{appdir}/MountWatch.app/Contents/MacOS/mountwatch-cli", target: "mountwatch"
 
   uninstall quit: "io.github.popolque.MountWatch"
 
