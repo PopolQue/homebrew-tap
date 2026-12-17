@@ -1,6 +1,6 @@
 cask "mountwatch" do
-  version "0.4.0"
-  sha256 "a885541f33a549fde069759a6664281686fa032e30b49d00ce5753fa4ee5fd57"
+  version "0.4.1"
+  sha256 "5ccb139cce08370ace309db304be7ef535f05f821faa3be7a5b7215dd9d2192e"
 
   url "https://github.com/PopolQue/MountWatch/releases/download/v#{version}/MountWatch-#{version}-universal.zip"
   name "MountWatch"
